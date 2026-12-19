@@ -2,9 +2,9 @@
 
 **Intelligence Manager** · [dbhavery.dev](https://dbhavery.dev)
 
-One role spanning the positions companies post as **AI Operations, Head of AI, AI Platform and FinOps, Forward Deployed Engineering, AI Transformation and AI Governance**.
+I am a business founder and operator who directs AI to do the work, and I am completing an MBA at Capella University. As an Intelligence Manager I cover the work companies post as **AI Operations, Head of AI, AI FinOps, AI Transformation and AI Governance**.
 
-I found and run small businesses that use AI to deliver their work, and I am completing an MBA at Capella University. I decide which work AI should handle and which remains with a person, direct and test the systems before release (built with AI coding tools), and report cost per result in figures a finance team can audit.
+I decide which work AI should handle and which remains with a person, direct and test the systems before release (built with AI coding tools), and report cost per result in figures a finance team can audit.
 
 ---
 
@@ -32,7 +32,7 @@ All work, with the problem each project solves: [dbhavery.dev/repositories](http
 ### Businesses
 
 - Founder and CEO, [angrynirds](https://angrynirds.com), a web and AI studio
-- Founder and Owner, StaFull Holdings, LLC, a fuel-delivery franchise company (pre-launch)
+- Founder, StaFull Holdings, LLC, a fuel-delivery franchise company that was planned and did not begin operating
 - Founder and Owner, Original Lumberjack, premium men's grooming products, run end to end from formulation to fulfillment
 - Founder and Owner, Precision Investigations
 - Founder, [Trucking Tutor](https://truckingtutor.com), a CDL training site
@@ -44,7 +44,13 @@ All work, with the problem each project solves: [dbhavery.dev/repositories](http
 
 ### Background
 
-Line-haul driver at Old Dominion Freight Line, earlier a line driver and company-certified driver trainer. Class A CDL with hazmat, tanker and triples endorsements.
+- Ida-Tran Freight Lines, Boise, Idaho: operations manager, outbound dock supervisor, dispatcher and driver, managing dozens of employees
+- Building Supply Wholesale, Boise, Idaho: operations manager and lead driver, managing 8 to 10 employees
+- Westpoint Transportation and Alpha Transport, Boise, Idaho and Portland, Oregon: fuel truck operator
+- Peninsula Truck Lines, Portland, Oregon: line-haul driver and company-certified driver trainer
+- Old Dominion Freight Line, Portland, Oregon: line-haul driver (current)
+
+Class A CDL with hazmat, tanker and triples endorsements.
 
 ---
 
