@@ -4,9 +4,7 @@
 
 One role spanning the positions companies post as **AI Operations, Head of AI, AI Platform and FinOps, Forward Deployed Engineering, AI Transformation and AI Governance**.
 
-I determine which work AI should handle and which remains with a person, build and evaluate the agents before release, and report cost per result in figures a finance team can audit.
-
-Background: 30 years in trucking, including line-haul driving and company-certified driver training.
+I found and run small businesses that use AI to deliver their work, and I am completing an MBA at Capella University. I decide which work AI should handle and which remains with a person, direct and test the systems before release (built with AI coding tools), and report cost per result in figures a finance team can audit.
 
 ---
 
@@ -31,19 +29,22 @@ All work, with the problem each project solves: [dbhavery.dev/repositories](http
 
 ---
 
-### Background
+### Businesses
 
-Class A CDL with hazmat, tanker and triples endorsements. Recent positions:
-
-- Founder, independent AI practice and angrynirds web and AI studio, 2023 to present
-- Line-haul driver, Old Dominion Freight Line, 2022 to present
-- Line driver and company-certified driver trainer, Peninsula Truck Lines, 2017 to 2021
-- Fuel tanker driver, Alpha Transport, 2012 to 2017
+- Founder and CEO, [angrynirds](https://angrynirds.com), a web and AI studio
+- Founder and Owner, StaFull Holdings, LLC, a fuel-delivery franchise company (pre-launch)
+- Founder and Owner, Original Lumberjack, premium men's grooming products, run end to end from formulation to fulfillment
+- Founder and Owner, Precision Investigations
+- Founder, [Trucking Tutor](https://truckingtutor.com), a CDL training site
 
 ### Education
 
-- **B.S. Computer Science**, Capella University ([verify](https://degreeverification.capella.edu/content/capella/degreeverification/Verification_Page), CeDiD 268P-KA6P-D3YN) · **MBA**, Capella University, in progress
+- **MBA**, Capella University, in progress · **B.S. Computer Science**, Capella University ([verify](https://degreeverification.capella.edu/content/capella/degreeverification/Verification_Page), CeDiD 268P-KA6P-D3YN)
 - Anthropic Academy courses, IBM AI Product Manager certificate, DeepLearning.AI Generative AI with LLMs ([all credentials](https://dbhavery.dev/credentials))
+
+### Background
+
+Line-haul driver at Old Dominion Freight Line, earlier a line driver and company-certified driver trainer. Class A CDL with hazmat, tanker and triples endorsements.
 
 ---
 
