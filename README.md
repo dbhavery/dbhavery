@@ -6,13 +6,15 @@ One role spanning the positions companies post as **AI Operations, Head of AI, A
 
 I determine which work AI should handle and which remains with a person, build and evaluate the agents before release, and report cost per result in figures a finance team can audit.
 
+Background: 30 years in trucking, including line-haul driving and company-certified driver training.
+
 ---
 
 ### Results
 
-- **3 → 0** incorrect answers on a 71-question evaluation of my production customer-service agent ([angrynirds.com](https://angrynirds.com))
-- **21 of 23** remaining handoffs traced to business policy that had not been set, so they were escalated as open decisions
-- **103** scenarios in the release evaluation; the build fails if answer quality falls below the floor
+- **3 → 0** answers with a defect on a 71-question re-run of my production customer-service agent ([angrynirds.com](https://angrynirds.com))
+- **21 of 23** remaining handoffs were questions no business document covered, so they were escalated as open decisions
+- **103** scenarios in the live evaluation of the production agent; [eval-gate](https://github.com/dbhavery/eval-gate) fails a CI build when LLM or RAG output regresses
 - Cost limits in production: output-token cap, chat-history cap, 8-step limit per run, per-visitor and daily call limits, and a manual shutoff
 
 ---
@@ -30,6 +32,8 @@ All work, with the problem each project solves: [dbhavery.dev/repositories](http
 ---
 
 ### Background
+
+Class A CDL with hazmat, tanker and triples endorsements. Recent positions:
 
 - Founder, independent AI practice and angrynirds web and AI studio, 2023 to present
 - Line-haul driver, Old Dominion Freight Line, 2022 to present
