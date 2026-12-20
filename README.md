@@ -2,9 +2,9 @@
 
 **Intelligence Manager** · [dbhavery.dev](https://dbhavery.dev)
 
-I am a business founder and operator who directs AI to do the work, and I am completing an MBA at Capella University. As an Intelligence Manager I cover the work companies post as **AI Operations, Head of AI, AI FinOps, AI Transformation and AI Governance**.
+Business founder and operator with an MBA from Capella University. As Intelligence Manager I am accountable for AI strategy, spending and risk, the scope companies post as **AI Operations, Head of AI, AI FinOps, AI Transformation and AI Governance**.
 
-I decide which work AI should handle and which remains with a person, direct and test the systems before release (built with AI coding tools), and report cost per result in figures a finance team can audit.
+I decide which work AI should handle and which remains with a person, require testing before each release, and report cost per result in figures a finance team can audit.
 
 ---
 
@@ -39,7 +39,7 @@ All work, with the problem each project solves: [dbhavery.dev/repositories](http
 
 ### Education
 
-- **MBA**, Capella University, in progress · **B.S. Computer Science**, Capella University ([verify](https://degreeverification.capella.edu/content/capella/degreeverification/Verification_Page), CeDiD 268P-KA6P-D3YN)
+- **MBA**, Capella University · **B.S. Computer Science**, Capella University ([verify](https://degreeverification.capella.edu/content/capella/degreeverification/Verification_Page), CeDiD 268P-KA6P-D3YN)
 - Anthropic Academy courses, IBM AI Product Manager certificate, DeepLearning.AI Generative AI with LLMs ([all credentials](https://dbhavery.dev/credentials))
 
 ### Background
